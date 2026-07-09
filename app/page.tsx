@@ -133,7 +133,7 @@ export default function MCPBuilder() {
                   onClick={addParam} 
                   className="text-xs flex items-center gap-1.5 px-3 py-1.5 bg-accent/10 hover:bg-accent/20 text-accent border border-accent/20 rounded-lg transition-colors"
                 >
-                  <Plus size={12} /> Add Parameter
+                  <Plus size={12} /> New Parameter
                 </button>
               </div>
 
@@ -188,7 +188,7 @@ export default function MCPBuilder() {
                 
                 {params.length === 0 && (
                   <div className="text-center py-6 text-xs text-muted-foreground border border-dashed border-border rounded-lg">
-                    No parameters yet. Add one to get started.
+                    No parameters defined yet — click "New Parameter" above to add your first one.
                   </div>
                 )}
               </div>
@@ -237,7 +237,7 @@ export default function MCPBuilder() {
             </div>
 
             <div className="mt-4 px-1 text-xs text-muted-foreground">
-              Paste this into your <span className="font-mono text-foreground/80">claude_desktop_config.json</span> tools array.
+              Tip: paste this into your <span className="font-mono text-foreground/80">claude_desktop_config.json</span> tools array, or drop it straight into your server's tool registry.
             </div>
           </div>
         </div>

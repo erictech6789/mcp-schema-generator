@@ -67,8 +67,13 @@ export default function MCPBuilder() {
               <Braces size={18} className="text-accent" />
             </div>
             <div>
-              <h1 className="text-base font-semibold tracking-tight">MCP Schema Generator</h1>
-              <p className="text-xs text-muted-foreground">Build Model Context Protocol tool definitions visually</p>
+              <h1 className="text-base font-semibold tracking-tight">
+                MCP Schema Generator
+                <span className="ml-2 inline-block px-1.5 py-0.5 text-[10px] font-mono uppercase tracking-wider rounded bg-accent/15 text-accent border border-accent/30 align-middle">
+                  v2
+                </span>
+              </h1>
+              <p className="text-xs text-muted-foreground">Design, preview, and export MCP tool schemas in seconds</p>
             </div>
           </div>
           <a 
@@ -240,8 +245,8 @@ export default function MCPBuilder() {
 
       <footer className="border-t border-border mt-12">
         <div className="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between text-xs text-muted-foreground">
-          <span>Built for developers building MCP tools</span>
-          <span className="font-mono">100% client-side · No tracking</span>
+          <span>Built for developers shipping MCP tools</span>
+          <span className="font-mono">100% client-side · No tracking · Open source</span>
         </div>
       </footer>
     </main>

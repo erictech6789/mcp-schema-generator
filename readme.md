@@ -9,6 +9,7 @@ A visual Model Context Protocol (MCP) tool definition builder. Build MCP-complia
 - **Dynamic Parameters**: Add, remove, and configure input parameters (name, type, description, required status).
 - **Export Options**: One-click "Copy to Clipboard" and "Download as JSON".
 - **Zero Maintenance**: 100% static React application with no backend.
+- **Privacy-First**: All schema generation happens in your browser — nothing ever leaves the page.
 
 ## Getting Started
 
